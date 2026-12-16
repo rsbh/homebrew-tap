@@ -3,28 +3,28 @@
 class Dash < Formula
   desc "Terminal home screen of widgets that drives Rex and Herdr"
   homepage "https://github.com/rsbh/dash"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rsbh/dash/releases/download/v0.1.0/dash-darwin-arm64.tar.gz"
-      sha256 "b131eb60c21e74d32cd31e0af79eb181b802808f18975160677bf636f7e45d51"
+      url "https://github.com/rsbh/dash/releases/download/v0.2.0/dash-darwin-arm64.tar.gz"
+      sha256 "2c7714d40d97b4b9d9ee3be3639bb41714fa20d082162b30bb1a3e498b7c7db0"
     end
     on_intel do
-      url "https://github.com/rsbh/dash/releases/download/v0.1.0/dash-darwin-x64.tar.gz"
-      sha256 "83071a21482cfee88e68d7bb647d3d6375c3c1d9b0bce82a4f089fd14470807a"
+      url "https://github.com/rsbh/dash/releases/download/v0.2.0/dash-darwin-x64.tar.gz"
+      sha256 "1ca195f0748ed47818551455e186bbbbce8cd55532a21955bcb86c6ce5a7f47e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rsbh/dash/releases/download/v0.1.0/dash-linux-arm64.tar.gz"
-      sha256 "1a3c6e1d0f1e7c42cc972ea2fe26295a4319e9df1a2f287410b2f50e4e90ef5e"
+      url "https://github.com/rsbh/dash/releases/download/v0.2.0/dash-linux-arm64.tar.gz"
+      sha256 "be0a4ef8004a35a5dd83be8211f78868fae27d0de9e02211990e8bd0070ab843"
     end
     on_intel do
-      url "https://github.com/rsbh/dash/releases/download/v0.1.0/dash-linux-x64.tar.gz"
-      sha256 "b4be878bbb761e832a9d48c46f2d021d77db791d9eff7a57c91a52f1eda1b217"
+      url "https://github.com/rsbh/dash/releases/download/v0.2.0/dash-linux-x64.tar.gz"
+      sha256 "e62b9f0dbe71fb350c75d589dd13da0adc6026c5eb84f737479631080c715598"
     end
   end
 
