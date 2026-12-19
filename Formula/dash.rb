@@ -3,7 +3,6 @@
 class Dash < Formula
   desc "Terminal home screen of widgets that drives Rex and Herdr"
   homepage "https://github.com/rsbh/dash"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
